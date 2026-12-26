@@ -5,7 +5,7 @@
 1. A ferramenta é a mesma, de **FelisbertoJPG** (licença MIT). O que mudou foi a forma de trabalhar.
 2. O original usa vários agentes e vários juízes por volta, para chegar à nota 9. O nosso usa um escultor só e chama um juiz só quando o modelo está pronto.
 3. Olhamos poucas imagens, cada uma com muita informação, e corrigimos vários defeitos de uma vez.
-4. Medido em 23 minutos: 19 chamadas ao modelo e 63.620 tokens escritos, para uma criatura de uns 95 mil triângulos e 71 ossos. **Ela ainda não estava pronta.** Depois da medida, o juiz olhou duas vezes e ainda não aprovou.
+4. Medido em 23 minutos: 19 chamadas ao modelo e 63.620 tokens escritos, para uma criatura de uns 95 mil triângulos e 71 ossos. **Ela ainda não estava pronta.** Depois da medida, o juiz olhou três vezes e ainda não aprovou. Até ali: 59 minutos, 46 chamadas e 107.089 tokens escritos, contando também a página deste fork.
 5. Não sabemos quanto o método original gastaria nessa peça. Por isso **não damos percentual de economia**.
 
 *Token* é o pedacinho de texto ou de imagem que a IA lê ou escreve. É ele que consome o limite do plano.
@@ -39,7 +39,7 @@ A coluna do original é **contagem das regras escritas nele**, não medida de us
 | Quem trabalha | escultor, texturizador, cartógrafo e até 3 juízes, em conversas separadas | um só, que faz forma e pintura |
 | Agentes por volta | completo: 4 a 5; leve: quem faz e 1 juiz | nenhum agente extra |
 | Voltas | completo: até a nota 9 (um rosto, de 5 a 10); leve: até 3 por etapa | 4 com foto até a medida, e uma quinta em andamento |
-| Juiz | a cada volta | um por vez, depois do modelo pronto; já olhou duas vezes |
+| Juiz | a cada volta | um por vez, depois do modelo pronto; já olhou três vezes |
 | Textos lidos | o escultor lê 4 textos do kit (uns 17,5 KB), mais os cadernos do projeto; cada juiz lê o `JURI.md` (5,5 KB) | os textos do kit, uma vez, na mesma conversa |
 | Fotos | 1 a 3 por mudança; os juízes também abrem e ampliam as deles | 7 imagens do modelo em 4 voltas, mais 3 do desenho |
 | Consertos | uma mudança por vez; no máximo 3 por recado, a partir da nota 7 | vários defeitos num script só |
@@ -89,7 +89,7 @@ O **rascunho grosso** economiza outra coisa: tempo de computador. O primeiro sai
 ## O que o nosso jeito perde
 
 - **Falta opinião de fora.** Quem faz se acostuma com o próprio erro. Três juízes separados acham mais, e acham mais cedo.
-- **Ainda sem aprovação.** Na segunda olhada, o juiz deu notas de 5 a 8, e só passa com 9. Cada olhada gastou uns 100 mil tokens na conversa do próprio juiz, fora da soma acima. Não podemos dizer que a qualidade é igual à do método original.
+- **Ainda sem aprovação.** Na terceira olhada, o juiz deu notas de 6 a 8 (média 7,1), e só passa com 9. Cada olhada gastou uns 100 mil tokens na conversa do próprio juiz, fora da soma acima. Não podemos dizer que a qualidade é igual à do método original.
 - **Menos precisão.** Sem a grade, um erro de proporção pode passar. Isso foi falha nossa: ela roda no computador e a lista dela é curta.
 - **Mais risco por volta.** Com muitos consertos juntos, um pode estragar o outro, e é mais difícil saber qual. O autor avisa disso no `JURI.md`.
 - **A forma não foi travada antes da cor.** Se o juiz reprovar a forma no fim, parte da pintura se refaz.

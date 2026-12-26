@@ -1,6 +1,6 @@
 # Para qualquer agente de IA
 
-Este arquivo serve a um agente que lê arquivos e roda comandos, sem plugin e sem subagentes. No Claude Code, use o plugin (veja o [README](README.md)). O processo é o mesmo. Fora do Claude Code ele ainda não foi testado.
+Este arquivo serve a um agente que lê arquivos e roda comandos, sem plugin e sem subagentes. No Claude Code, use o plugin (veja o [README](README-ORIGINAL.md)). O processo é o mesmo. Fora do Claude Code ele ainda não foi testado.
 
 Os caminhos são relativos à raiz deste repositório. Nos arquivos de `plugins/`, onde estiver `${CLAUDE_PLUGIN_ROOT}`, leia `plugins/escultor-3d`. Trabalhe na pasta do projeto da pessoa e nunca escreva dentro de `plugins/`.
 

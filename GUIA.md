@@ -1,6 +1,6 @@
 # Guia
 
-Os detalhes que não cabem no [README](README.md).
+Os detalhes que não cabem no [README](README-ORIGINAL.md).
 
 1. [O desenho](#1-o-desenho)
 2. [O que acontece em cada etapa](#2-o-que-acontece-em-cada-etapa)

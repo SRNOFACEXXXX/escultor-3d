@@ -46,11 +46,14 @@ Leia antes: https://github.com/SRNOFACEXXXX/escultor-3d/blob/main/docs/COMPARATI
 
 # Quanto gastou
 
-| 23 minutos | 63.620 | 1 |
-|:---:|:---:|:---:|
-| do desenho até a etapa 3 | tokens escritos pela IA | agente trabalhando |
+| | Até a etapa 3 | Até a etapa 4 |
+|---|:---:|:---:|
+| ⏱️ Tempo | 23 minutos | **59 minutos** |
+| ✍️ Tokens escritos pela IA | 63.620 | **107.089** |
 
-**Situação:** em acabamento. O juiz já olhou duas vezes e ainda não aprovou (notas de 5 a 8; passa com 9).
+A conta da etapa 4 inclui a pesquisa das texturas e esta página. Os três juízes ficam fora: uns 100 mil tokens lidos e escritos cada um.
+
+**Nota do juiz:** 7,1 de média na terceira volta. Ainda não passou (precisa de 9 em tudo).
 
 **Quanto economiza?** Ainda não dá para dizer: falta medir o mesmo monstro feito do jeito original.
 
