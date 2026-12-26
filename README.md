@@ -1,5 +1,7 @@
 # Escultor 3D
 
+> **Neste fork:** o guia [Como gastar menos tokens com o escultor-3d](docs/COMPARATIVO-ECONOMIA.md) compara o método original com o nosso, com números medidos e passos para repetir em outro modelo.
+
 Um conjunto de agentes para o Claude Code que transforma o seu desenho num modelo 3D pronto para o jogo, num arquivo `.glb`.
 
 Você entrega o concept de um item, de um monstro ou de um personagem. Um agente esculpe em código, outro pinta, e três juízes medem o modelo contra o desenho e dão nota. Só passa com 9.
