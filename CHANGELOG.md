@@ -16,3 +16,7 @@ Primeira versão pública.
 ### Próximos passos
 - Um teste padrão, para comparar o resultado de IAs diferentes com o mesmo desenho.
 - Técnica própria para a tinta de rosto a partir do mapa.
+
+## Estúdio sem navegador
+- `kit/estudio-cpu.mjs`: o fotografar.mjs tira as mesmas fotos no processador quando não acha navegador, ou com `--cpu`. Mesma câmera, escala, luzes e fotos.json; sem sombras projetadas e sem mapa de relevo. Serve para nuvem e servidor sem placa de vídeo.
+- `programas.mjs` não para mais por falta de navegador quando há ffmpeg: só o exportar.mjs (itens) precisa dele.
